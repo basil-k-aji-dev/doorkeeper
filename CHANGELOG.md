@@ -8,6 +8,7 @@ User-visible changes worth mentioning.
 ## main
 
 - [#PR ID] Description of the change.
+- [#2031] Preserve whitespace-only `state` values in authorization responses to follow RFC 6749.
 - [#2030] Authorization redirects now preserve registered query parameters with empty or whitespace-only values when adding response parameters (RFC 6749 §3.1.2).
 - [#2029] `/oauth/token` now sends a Basic challenge in `WWW-Authenticate` when a grant strategy returns `invalid_client` for HTTP Basic credentials (RFC 6749 §5.2). Raised exceptions still use the existing error handlers.
 - [#2027] The authorization endpoint now returns `invalid_scope` instead of `invalid_request` when the client omits `scope` and no default scopes are configured (RFC 6749 §3.3).
